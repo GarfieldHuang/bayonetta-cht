@@ -1,0 +1,11 @@
+work/
+__pycache__/
+*.pyc
+# 遊戲檔案一律不進版控
+*.dat
+*.dtt
+*.mcd
+*.mes
+*.wtb
+*.dds
+*.exe
